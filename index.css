@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-wrapper{
+    width: 550px;
+    height: 550px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.color-picker-form{
+    padding: 1.5em 0.875em;
+    display: flex;
+    gap: 0.75em;
+}
+
+.color-main-input{
+    height: 42px;
+    width: 62px;
+    border: none;
+    background-color: none;
+    cursor: pointer;
+}
+
+.color-mode-select,
+.btn{
+    background-color: #fff;
+    border: 1px solid #D1D5DB;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.color-mode-select{
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.5em 0.75em;
+    appearance: none; /* Disable the default arrow */
+    -webkit-appearance: none; /* For WebKit-based browsers */
+    -moz-appearance: none; /* For Firefox */
+    background-image: url('/img/chevron-down-solid-full.svg');
+    background-repeat: no-repeat;
+    background-position: right 0.5em center;
+    background-size: 20px;
+    flex-grow: 1;
+}
+
+
+.btn{
+    font-family: inherit;
+    font-size: 0.75rem;
+    padding: 0.75em;
+}
+
+.palette-colors,
+.palette-codes{
+    display: flex;
+}
+
+.palette-colors{
+    flex-grow: 1;
+}
+
+.palette-code{
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.15em;
+}
+
+.palette-color,
+.palette-code{
+    width: 100%;
+    list-style: none;
+}
+
